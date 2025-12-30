@@ -1,0 +1,14 @@
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\bin\Debug\net9.0\Hangman_Game.exe
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\bin\Debug\net9.0\Hangman_Game.deps.json
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\bin\Debug\net9.0\Hangman_Game.runtimeconfig.json
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\bin\Debug\net9.0\Hangman_Game.dll
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\bin\Debug\net9.0\Hangman_Game.pdb
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\obj\Debug\net9.0\Hangman_Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\obj\Debug\net9.0\Hangman_Game.AssemblyInfoInputs.cache
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\obj\Debug\net9.0\Hangman_Game.AssemblyInfo.cs
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\obj\Debug\net9.0\Hangman_Game.csproj.CoreCompileInputs.cache
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\obj\Debug\net9.0\Hangman_Game.dll
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\obj\Debug\net9.0\refint\Hangman_Game.dll
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\obj\Debug\net9.0\Hangman_Game.pdb
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\obj\Debug\net9.0\Hangman_Game.genruntimeconfig.cache
+C:\Users\Fero\Documents\C#Projects\Hangman_Game\src\obj\Debug\net9.0\ref\Hangman_Game.dll
